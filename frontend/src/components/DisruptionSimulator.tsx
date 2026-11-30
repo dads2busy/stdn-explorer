@@ -207,7 +207,7 @@ export function DisruptionSimulator({ domain, includePC }: DisruptionProps) {
                               onClick={(e) => { e.stopPropagation(); toggleComponent(compKey); }}
                             >
                               <td className="exposure-td sticky-col disruption-component-name">
-                                {comp.component}
+                                {comp.component || "Assembly-level process"}
                               </td>
                               <td className="exposure-td" />
                               <td className="exposure-td" />
@@ -291,7 +291,7 @@ export function DisruptionSimulator({ domain, includePC }: DisruptionProps) {
                 </div>
                 {tech.components.map((comp) => (
                   <div key={comp.component} className="detail-section">
-                    <span className="detail-label">{comp.component}</span>
+                    <span className="detail-label">{comp.component || "Assembly-level process"}</span>
                     {comp.materials.map((m, i) => (
                       <div key={i} className="detail-row">
                         <span className="detail-value">
