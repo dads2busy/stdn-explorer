@@ -41,19 +41,19 @@ Five tabular views provide quantitative measures of supply chain risk.
 
 ![Concentration heatmap showing HHI scores for materials across technologies](writeup_screenshots/02_concentration_heatmap.png)
 
-The Concentration view is an HHI heatmap measuring how geographically concentrated each material's production is. Materials are rows, technologies are columns, and cells are color coded from green (diversified) through amber and orange to red (near-monopoly). Helium's HHI of 2,815 puts it in the "high concentration" range, with Qatar (38.8%) and the United States (35.3%) together accounting for over 74% of global output. Clicking any cell opens a detail panel with the exact score and a ranked list of producing countries.
+The Concentration view is an HHI heatmap measuring how geographically concentrated each material's production is. Materials are rows, technologies are columns, and cells are color coded from green (diversified) through amber and orange to red (near-monopoly). Helium's HHI of 3,249 puts it in the "high concentration" range, with the United States (43.8%) and Qatar (34.6%) together accounting for about 78% of global output. Clicking any cell opens a detail panel with the exact score and a ranked list of producing countries.
 
 ### Dominance
 
 ![Dominance table ranking countries by top-producer count](writeup_screenshots/03_dominance_table.png)
 
-The Dominance view ranks countries by how many materials they lead in as the world's top producer. China and the United States sit at the top with hundreds of top-producer positions each. Countries with Low dominance can still pose concentrated risk. Qatar leads in just one material but that material touches 173 technologies, giving it a disproportionate disruption footprint for a country that otherwise ranks near the bottom of the table.
+The Dominance view ranks countries by how many materials they lead in as the world's top producer. China and the United States sit at the top with hundreds of top-producer positions each. Countries with Low dominance can still pose concentrated risk. Qatar leads in no material, but it is the second-largest producer of Helium, which touches 152 technologies (173 with Helium's variant names), giving it a disproportionate disruption footprint for a country that otherwise ranks near the bottom of the table.
 
 ### Overlap
 
 ![Overlap view showing materials shared across multiple technologies](writeup_screenshots/04_overlap_systemic_risk.png)
 
-The Overlap view finds materials and countries shared across many technologies. A material in only one technology's supply chain is an isolated risk. A material shared across 152 technologies is a systemic one. The Shared Materials tab lists every material appearing in two or more technologies, sorted by count. The Shared Countries tab flips the question, showing which countries supply the most technologies. Qatar appears at 173 technologies through only 10 materials at a 36.2% average share, a narrow but deep exposure.
+The Overlap view finds materials and countries shared across many technologies. A material in only one technology's supply chain is an isolated risk. A material shared across 152 technologies is a systemic one. The Shared Materials tab lists every material appearing in two or more technologies, sorted by count. The Shared Countries tab flips the question, showing which countries supply the most technologies. Qatar appears at 173 technologies through only 10 materials at a 32.6% average share, a narrow but deep exposure.
 
 ### Supply disruption
 
@@ -83,7 +83,7 @@ The Methodology tab documents the formal definitions behind every metric: the HH
 
 An analyst investigating a reduction in Qatar's Helium production would work through the dashboard roughly in this order:
 
-Start with the Material Network to establish scope. Helium touches 152 technologies across all three domains. Move to the Technology Network to see how Helium enters any individual supply chain: as a process consumable for leak testing, not as a constituent material in the final product. Check Concentration for the market structure: HHI of 2,815, top two producers hold over 74%. Look at Dominance for Qatar's position: Low overall, but one material across 173 technologies. Confirm the systemic scope in Overlap: a disruption hits 152 technologies in parallel, not in sequence. Run the Supply Disruption simulator: all Qatar-dependent technologies get a High severity rating. Check Trade Disruption for the import picture: US exposure has shifted from Qatar to Canada since 2022. Generate a structured report from the Analyst section to pull it all together.
+Start with the Material Network to establish scope. Helium touches 152 technologies across all three domains. Move to the Technology Network to see how Helium enters any individual supply chain: as a process consumable for leak testing, not as a constituent material in the final product. Check Concentration for the market structure: HHI of 3,249, top two producers hold about 78%. Look at Dominance for Qatar's position: Low overall, but the second-largest share of one material across 173 technologies. Confirm the systemic scope in Overlap: a disruption hits 152 technologies in parallel, not in sequence. Run the Supply Disruption simulator: all Qatar-dependent technologies get a High severity rating. Check Trade Disruption for the import picture: US exposure has shifted from Qatar to Canada since 2022. Generate a structured report from the Analyst section to pull it all together.
 
 The dashboard does not tell an analyst what to do about the scenario. It tells them where to look and gives them numbers to work with.
 

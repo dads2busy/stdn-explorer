@@ -4,6 +4,8 @@
 **Format: Screen recording with voiceover narration**
 **Scenario: Assessing the impact of a 40% reduction in Qatar's Helium production**
 
+> **Data update, 30 November 2026.** The recorded video (April 2026) shows earlier helium shares (Qatar 38.8%, US 35.3%, HHI 2,815). This script now uses the current figures from USGS 2024 estimates (US 43.8%, Qatar 34.6%, HHI 3,249). Re-record the affected scenes to match.
+
 ---
 
 ## INTRO (0:00 - 0:20)
@@ -50,7 +52,7 @@
 
 **[Action: Click the Qatar country node. The detail panel updates to show Qatar's production share for Helium.]**
 
-> Selecting Qatar in the graph shows it holding 38.8% of global Helium production.
+> Selecting Qatar in the graph shows it holding 34.6% of global Helium production, second to the United States.
 
 **[Action: Click back on the Helium node. Detail panel shows navigation buttons. Click "See Technology/Material Country Concentration" button. Dashboard navigates to Concentration view with Smartphone/Helium cell pre-selected.]**
 
@@ -64,9 +66,9 @@
 
 > The Concentration view shows a heatmap of HHI scores, a standard measure of market concentration. Materials are rows, technologies are columns. Red and orange cells mean production is controlled by a small number of countries.
 
-**[Action: Helium/Smartphone cell already selected via nav button. Detail panel shows HHI of ~2,815, top producers: Qatar 38.8%, US 35.3%, Algeria 5.9%.]**
+**[Action: Helium/Smartphone cell already selected via nav button. Detail panel shows HHI of ~3,249, top producers: US 43.8%, Qatar 34.6%, Russia 9.2%.]**
 
-> For the Smartphone, Helium's HHI is 2,815, which falls in the high concentration range. Only six countries produce it at any scale, and the top two, the United States and Qatar, account for over 95% of global output. A 40% cut to Qatar's production removes roughly 15.5% of world supply. In a market this concentrated, there is no spare capacity to absorb that.
+> For the Smartphone, Helium's HHI is 3,249, which falls in the high concentration range. Only seven countries produce it at any scale, and the top two, the United States and Qatar, account for about 78% of global output. A 40% cut to Qatar's production removes roughly 13.8% of world supply. In a market this concentrated, there is no spare capacity to absorb that.
 
 ---
 
@@ -74,11 +76,11 @@
 
 **[Action: Click "Dominance" tab. Table loads sorted by dominated materials. Scroll to find Qatar.]**
 
-> The Dominance view ranks countries by how many materials they lead in. China and the United States dominate hundreds of materials. Qatar appears further down with a Low classification. It leads in just one material.
+> The Dominance view ranks countries by how many materials they lead in. China and the United States dominate hundreds of materials. Qatar appears further down with a Low classification. It leads in no material, but it is the second-largest producer of Helium.
 
 **[Action: Click Qatar's row. Detail panel opens.]**
 
-> But look at the reach: 60 out of 60 technologies affected in the Microelectronics domain alone, with an average share of 36.2%. Qatar's risk profile is narrow but deep. One material, nearly every technology.
+> But look at the reach: 60 out of 60 technologies affected in the Microelectronics domain alone, with an average share of 34.0%. Qatar's risk profile is narrow but deep. One material, nearly every technology.
 
 ---
 
@@ -86,7 +88,7 @@
 
 **[Action: Select "All Domains" from the domain dropdown. Click "Overlap" tab. Shared Materials sub-tab is shown.]**
 
-> The Overlap view answers a direct question: if Qatar's Helium output drops, how many technologies feel it at once? Helium is the third most widely shared material in the dataset, appearing in 152 technologies with an HHI of 2,815.
+> The Overlap view answers a direct question: if Qatar's Helium output drops, how many technologies feel it at once? Helium is the third most widely shared material in the dataset, appearing in 152 technologies with an HHI of 3,249.
 
 **[Action: Click "Shared Countries" sub-tab. Scroll to Qatar.]**
 
@@ -98,9 +100,9 @@
 
 **[Action: Click "Supply Disruption" tab. Select "Qatar" from the country dropdown. Results load.]**
 
-> The Supply Disruption simulator models what happens if a country stops producing entirely. Selecting Qatar: 0 Critical, 152 High severity technologies, 173 total affected. Every Helium-dependent technology gets a High rating because Qatar holds 38.8% of production.
+> The Supply Disruption simulator models what happens if a country stops producing entirely. Selecting Qatar: 0 Critical, 152 High severity technologies, 173 total affected. Every Helium-dependent technology gets a High rating because Qatar holds 34.6% of production, above the 30% threshold.
 
-**[Action: Click to expand the Laptop PC row, showing Helium at 38.8% affecting multiple components.]**
+**[Action: Click to expand the Laptop PC row, showing Helium at 34.6% affecting multiple components.]**
 
 > Expanding any row shows the specific materials and components at risk.
 
@@ -130,7 +132,7 @@
 
 **[Action: Scroll through the report briefly. Then type in the Gemini chat: "What is the potential trade disruption impact on the United States of a 40% reduction in Helium production by Qatar?" Send and show the response.]**
 
-> The Ask Gemini sidebar lets you ask follow-up questions using the full dataset as context. Asking specifically about the 40% Qatar reduction, Gemini calculates a 15.5% global supply reduction and flags the systemic risk across all 152 dependent technologies.
+> The Ask Gemini sidebar lets you ask follow-up questions using the full dataset as context. Asking specifically about the 40% Qatar reduction, Gemini calculates a global supply reduction of about 13.8% and flags the systemic risk across all 152 dependent technologies.
 
 ---
 
@@ -165,4 +167,4 @@
 - Pause briefly (1-2 seconds) after each major UI state change to let the viewer read
 - Narration pacing: roughly 150 words per minute (broadcast standard)
 - Total narration word count: ~730 words at ~150 wpm = ~4:50 of narration; tighten pauses and overlap narration with transitions to hit the 3:15-3:25 target
-- Consider adding subtle zoom/highlight effects on key numbers (152 technologies, 38.8%, HHI 2,815) during post-production
+- Consider adding subtle zoom/highlight effects on key numbers (152 technologies, 34.6%, HHI 3,249) during post-production
