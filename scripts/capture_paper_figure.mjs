@@ -97,8 +97,22 @@ async function main() {
   await page.waitForSelector(".heatmap-detail-panel", { timeout: 10000 });
   await page.waitForTimeout(500);
   // Undo the focus dimming so all labels stay legible; the selected cell keeps its outline.
-  await page.evaluate(() => document.querySelectorAll(".heatmap-table .dimmed").forEach((e) => e.classList.remove("dimmed")));
-  await page.addStyleTag({ content: ".heatmap-scroll{max-height:none!important;overflow:visible!important}" });
+  await page.evaluate(() => {
+    document.querySelectorAll(".heatmap-table .dimmed").forEach((e) => e.classList.remove("dimmed"));
+    // Empty cells in the focused row/column get a tint; drop it so "no edge" reads as blank.
+    document.querySelectorAll(".heatmap-table .heatmap-cell.empty").forEach((e) => e.classList.remove("focused"));
+  });
+  // Show full technology names and enlarge text slightly for print.
+  await page.addStyleTag({ content: `
+    .heatmap-scroll{max-height:none!important;overflow:visible!important}
+    .heatmap-tech-label{max-height:none!important;overflow:visible!important;text-overflow:clip!important;font-size:0.8rem!important}
+    .heatmap-row-label{font-size:0.9rem!important}
+    .heatmap-cell-value{font-size:0.8rem!important}
+    .heatmap-cell{min-width:64px!important;height:34px!important}
+    .heatmap-cell.empty.focused,.heatmap-cell.empty{background:transparent!important}` });
+  await page.waitForTimeout(300);
+  await page.mouse.move(0, 0);  // clear hover outlines
+  await page.waitForTimeout(200);
   await page.locator(".heatmap-table").screenshot({ path: path.join(OUT, "a_concentration_table.png") });
   await page.locator(".heatmap-detail-panel").screenshot({ path: path.join(OUT, "a_concentration_detail.png") });
 
@@ -130,9 +144,16 @@ async function main() {
     });
     document.querySelectorAll(".exposure-container .measure-description, .exposure-container .read-more").forEach((e) => (e.style.display = "none"));
   }, { keep: KEEP_DISRUPTION_ROWS, expand: EXPAND_TECH });
-  await page.addStyleTag({ content: ".heatmap-scroll{max-height:none!important;overflow:visible!important}" });
+  // Fit the table to its content instead of the full window width.
+  await page.addStyleTag({ content: `
+    .heatmap-scroll{max-height:none!important;overflow:visible!important}
+    .exposure-table{width:auto!important}
+    .exposure-table .exposure-td,.exposure-table .exposure-th{padding-left:14px!important;padding-right:14px!important}` });
   await page.waitForTimeout(300);
+  await page.mouse.move(0, 0);
+  await page.waitForTimeout(200);
   await page.locator(".exposure-container .heatmap-controls").screenshot({ path: path.join(OUT, "b_disruption_summary.png") });
+  await page.locator(".disruption-summary-badges").screenshot({ path: path.join(OUT, "b_disruption_badges.png") });
   await page.locator(".exposure-container .exposure-table").screenshot({ path: path.join(OUT, "b_disruption_table.png") });
 
   await browser.close();
