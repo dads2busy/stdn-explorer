@@ -1,1 +1,1 @@
-{"country": "Qatar", "exposures": [{"technology": "MRI Machine", "component": "Superconducting Magnet", "material": "Helium", "percentage": 38.82, "provenance": "USGS", "dependency_type": "constituent"}]}
+{"country": "Qatar", "exposures": [{"technology": "MRI Machine", "component": "Superconducting Magnet", "material": "Helium", "percentage": 34.59, "provenance": "USGS", "dependency_type": "constituent"}]}
