@@ -4,7 +4,7 @@
 **Format: Screen recording with voiceover narration**
 **Scenario: Assessing the impact of a 40% reduction in Qatar's Helium production**
 
-> **Data update, 30 November 2026.** The recorded video (April 2026) shows earlier helium shares (Qatar 38.8%, US 35.3%, HHI 2,815). This script now uses the current figures from USGS 2024 estimates (US 43.8%, Qatar 34.6%, HHI 3,249). Re-record the affected scenes to match.
+> **Data update, 30 November 2026.** The recorded video (April 2026) shows earlier helium shares (Qatar 38.8%, US 35.3%, HHI 2,815). This script now uses the current figures from USGS 2024 estimates (US 43.8%, Qatar 34.6%, HHI 3,249). Helium name variants were also merged, so Helium now reaches 170 technologies (152 in the recording). Re-record the affected scenes to match.
 
 ---
 
@@ -20,11 +20,11 @@
 
 ## SCENE 1: Material Network - Scope (0:20 - 0:50)
 
-**[Action: Click "Material Network" tab. Select "Helium" from the material dropdown. Graph renders showing 152 technologies across 3 domains.]**
+**[Action: Click "Material Network" tab. Select "Helium" from the material dropdown. Graph renders showing 170 technologies across 3 domains.]**
 
 > We start with the Material Network. This view works in the opposite direction from the rest of the dashboard. Instead of picking a technology and looking at what it needs, we pick a material and see everything that depends on it.
 >
-> Selecting Helium, we immediately see 152 technologies across all three domains. Three rings of subdomains and technologies fan out from the center. This is not a niche material. It touches nearly everything in our sample dataset.
+> Selecting Helium, we immediately see 170 technologies across all three domains. Three rings of subdomains and technologies fan out from the center. This is not a niche material. It touches nearly everything in our sample dataset.
 
 **[Action: Click on the Microelectronics domain node. The graph zooms in to show only Microelectronics subdomains and technologies.]**
 
@@ -88,11 +88,11 @@
 
 **[Action: Select "All Domains" from the domain dropdown. Click "Overlap" tab. Shared Materials sub-tab is shown.]**
 
-> The Overlap view answers a direct question: if Qatar's Helium output drops, how many technologies feel it at once? Helium is the third most widely shared material in the dataset, appearing in 152 technologies with an HHI of 3,249.
+> The Overlap view answers a direct question: if Qatar's Helium output drops, how many technologies feel it at once? Helium is the second most widely shared material in the dataset, appearing in 170 technologies with an HHI of 3,249.
 
 **[Action: Click "Shared Countries" sub-tab. Scroll to Qatar.]**
 
-> Switching to Shared Countries, Qatar shows up touching 173 technologies but through only 10 materials. Compare that to China at the top, which touches 180 technologies through 920 materials. Qatar's exposure is concentrated in a single commodity.
+> Switching to Shared Countries, Qatar shows up touching 173 technologies but through only 7 materials. Compare that to China at the top, which touches 180 technologies through 920 materials. Qatar's exposure is concentrated in a single commodity.
 
 ---
 
@@ -100,7 +100,7 @@
 
 **[Action: Click "Supply Disruption" tab. Select "Qatar" from the country dropdown. Results load.]**
 
-> The Supply Disruption simulator models what happens if a country stops producing entirely. Selecting Qatar: 0 Critical, 152 High severity technologies, 173 total affected. Every Helium-dependent technology gets a High rating because Qatar holds 34.6% of production, above the 30% threshold.
+> The Supply Disruption simulator models what happens if a country stops producing entirely. Selecting Qatar: 0 Critical, 170 High severity technologies, 173 total affected. Every Helium-dependent technology gets a High rating because Qatar holds 34.6% of production, above the 30% threshold.
 
 **[Action: Click to expand the Laptop PC row, showing Helium at 34.6% affecting multiple components.]**
 
@@ -132,7 +132,7 @@
 
 **[Action: Scroll through the report briefly. Then type in the Gemini chat: "What is the potential trade disruption impact on the United States of a 40% reduction in Helium production by Qatar?" Send and show the response.]**
 
-> The Ask Gemini sidebar lets you ask follow-up questions using the full dataset as context. Asking specifically about the 40% Qatar reduction, Gemini calculates a global supply reduction of about 13.8% and flags the systemic risk across all 152 dependent technologies.
+> The Ask Gemini sidebar lets you ask follow-up questions using the full dataset as context. Asking specifically about the 40% Qatar reduction, Gemini calculates a global supply reduction of about 13.8% and flags the systemic risk across all 170 dependent technologies.
 
 ---
 
@@ -167,4 +167,4 @@
 - Pause briefly (1-2 seconds) after each major UI state change to let the viewer read
 - Narration pacing: roughly 150 words per minute (broadcast standard)
 - Total narration word count: ~730 words at ~150 wpm = ~4:50 of narration; tighten pauses and overlap narration with transitions to hit the 3:15-3:25 target
-- Consider adding subtle zoom/highlight effects on key numbers (152 technologies, 34.6%, HHI 3,249) during post-production
+- Consider adding subtle zoom/highlight effects on key numbers (170 technologies, 34.6%, HHI 3,249) during post-production

@@ -10,7 +10,7 @@ The tool is built around questions like: Which technologies are most exposed to 
 
 This guide walks through each section of the dashboard using a concrete scenario: tracing technologies that rely on Helium and working out what a 40% reduction in Helium production from Qatar would mean across all three sectors.
 
-> **Data update, 30 November 2026.** Helium producer shares now use the USGS Mineral Commodity Summaries 2025 estimates for 2024 (United States 43.8%, Qatar 34.6%, HHI 3,249). Earlier versions of the dataset kept only five producers and one of two USGS entries for the United States, which gave Qatar 38.8%, the United States 35.3%, and an HHI of 2,815. The text below uses the current figures; screenshots and the video walkthrough were made with the earlier figures. The U.S. total includes helium withdrawn from the federal Cliffside Field reserve (13 of 81 million cubic meters), which the USGS counts in world production.
+> **Data update, 30 November 2026.** Helium producer shares now use the USGS Mineral Commodity Summaries 2025 estimates for 2024 (United States 43.8%, Qatar 34.6%, HHI 3,249). Earlier versions of the dataset kept only five producers and one of two USGS entries for the United States, which gave Qatar 38.8%, the United States 35.3%, and an HHI of 2,815. On the same date, three helium name variants (Helium gas, Helium for leak testing, Helium for leak detection) were merged into Helium, which now reaches 170 technologies rather than 152. The text below uses the current figures; screenshots and the video walkthrough were made with the earlier figures. The U.S. total includes helium withdrawn from the federal Cliffside Field reserve (13 of 81 million cubic meters), which the USGS counts in world production.
 
 ## Video walkthrough
 
@@ -46,15 +46,15 @@ In the Helium scenario, selecting Smartphone in All Domains mode and clicking on
 
 ## Section 2: Material network
 
-![Material Network view showing Helium's 152 technology dependencies](writeup_screenshots/07_material_network_helium.png)
+![Material Network view showing Helium's 170 technology dependencies](writeup_screenshots/07_material_network_helium.png)
 
 The Material Network works in the other direction. Instead of starting from a technology and looking outward to its materials and suppliers, you start from a single material and see every technology that depends on it.
 
-Select Helium from the material dropdown and the graph immediately shows 152 technologies across all three domains. Helium sits at the center. The next ring out shows the three industry domains (Microelectronics, Biotechnology, Pharmaceuticals). Beyond that, subdomains fan out, and the outermost ring shows individual technologies.
+Select Helium from the material dropdown and the graph immediately shows 170 technologies across all three domains. Helium sits at the center. The next ring out shows the three industry domains (Microelectronics, Biotechnology, Pharmaceuticals). Beyond that, subdomains fan out, and the outermost ring shows individual technologies.
 
-The sidebar displays summary statistics: 3 domains, 36 subdomains, 152 technologies. Clicking on a domain node narrows the graph to just that domain's subdomains and technologies. Double-clicking a technology node takes you to the Technology Network view with that technology loaded.
+The sidebar displays summary statistics: 3 domains, 36 subdomains, 170 technologies. Clicking on a domain node narrows the graph to just that domain's subdomains and technologies. Double-clicking a technology node takes you to the Technology Network view with that technology loaded.
 
-For the Qatar/Helium scenario, this is where the breadth of the problem becomes clear. Helium is not a niche material. It touches 152 out of 180 technologies in the dataset: Smartphones, PCR Thermocyclers, Aseptic Vial Filling Lines, and 149 others. A disruption to Helium supply hits almost everything.
+For the Qatar/Helium scenario, this is where the breadth of the problem becomes clear. Helium is not a niche material. It touches 170 out of 180 technologies in the dataset: Smartphones, PCR Thermocyclers, Aseptic Vial Filling Lines, and 167 others. A disruption to Helium supply hits almost everything.
 
 ---
 
@@ -80,7 +80,7 @@ The Dominance view ranks countries by the number of materials for which they are
 
 The table shows each country's dominance classification (Critical, High, Moderate, or Low), how many materials it leads in, how many technologies it affects, and its average and maximum market shares. China and the United States sit at the top as Critical, with 746 and 166 top-producer positions. Japan follows as High with 8.
 
-Qatar appears further down the table with a Low dominance classification. It is not the top producer of any material in the dataset, but it is the second-largest producer of Helium and supplies materials to 173 technologies. Its average share is 32.6% and its maximum is 34.6%. Click Qatar's row and you see that its supply chain influence comes almost entirely through Helium and its variants (Helium gas, Helium for leak testing, and several others).
+Qatar appears further down the table with a Low dominance classification. It is not the top producer of any material in the dataset, but it is the second-largest producer of Helium and supplies materials to 173 technologies. Its average share is 34.2% and its maximum is 34.6%. Click Qatar's row and you see that its supply chain influence comes almost entirely through Helium, plus three entries that name helium or nitrogen for leak testing.
 
 Qatar is not a dominant producer in the way China or the United States is. But its concentration in a single material that happens to touch nearly every technology in the dataset gives it a disproportionate disruption potential. Qatar's risk profile is narrow but deep: the second-largest share of one material, 173 technologies.
 
@@ -96,7 +96,7 @@ The Overlap view finds materials and countries that are shared across many techn
 
 The Shared Materials tab lists every material appearing in two or more technologies, sorted by the count of technologies that depend on it. Each row shows the material name, how many technologies share it, the material's HHI concentration score, the top producer, and that producer's share. In the current dataset, 248 materials are shared across multiple technologies.
 
-Helium appears near the top: 152 technologies, HHI of 3,249, the United States as top producer at 43.8% and Qatar second at 34.6%. Only Aluminum (175 technologies) and Cleaning solvents (169) appear in more. Helium is both widely shared and concentrated in a small number of producing countries. That combination is what makes it a systemic risk rather than just a common input.
+Helium appears near the top: 170 technologies, HHI of 3,249, the United States as top producer at 43.8% and Qatar second at 34.6%. Only Aluminum (175 technologies) appears in more. Helium is both widely shared and concentrated in a small number of producing countries. That combination is what makes it a systemic risk rather than just a common input.
 
 Clicking a material row opens a detail panel showing exactly which technologies depend on it. For Helium, that list spans all three domains.
 
@@ -106,9 +106,9 @@ Clicking a material row opens a detail panel showing exactly which technologies 
 
 The Shared Countries tab flips the question: instead of asking which materials are shared, it asks which countries supply materials to the most technologies. Each row shows a country, the number of technologies it supplies, how many distinct materials it provides, and its average production share across all of them.
 
-The top of the list is dominated by countries that supply many different materials to many technologies. China, Germany, India, and Japan each touch all 180 technologies. Qatar appears further down at 173 technologies, but its row tells a different story than the countries above it. Those countries supply hundreds of distinct materials at relatively low average shares. Qatar supplies only 10 materials at an average share of 32.6%. Its overlap is narrow in material count but broad in technology reach, and its average share per material is among the highest in the table.
+The top of the list is dominated by countries that supply many different materials to many technologies. China, Germany, India, and Japan each touch all 180 technologies. Qatar appears further down at 173 technologies, but its row tells a different story than the countries above it. Those countries supply hundreds of distinct materials at relatively low average shares. Qatar supplies only 7 materials at an average share of 34.2%. Its overlap is narrow in material count but broad in technology reach, and its average share per material is among the highest in the table.
 
-For the Helium scenario, these two sub-tabs together answer the question of scope. The Shared Materials tab shows that Helium is in 152 technologies simultaneously. The Shared Countries tab shows that Qatar, through Helium and a handful of related materials, touches 173 technologies at a 32.6% average share. A disruption does not cascade through a chain. It hits 152 technologies in parallel. Compare that to a material like Gallium Arsenide, which might score higher on concentration but affects far fewer technologies. The distinction between concentrated-but-narrow and concentrated-and-wide is what this view is designed to surface.
+For the Helium scenario, these two sub-tabs together answer the question of scope. The Shared Materials tab shows that Helium is in 170 technologies simultaneously. The Shared Countries tab shows that Qatar, through Helium and a handful of related materials, touches 173 technologies at a 34.2% average share. A disruption does not cascade through a chain. It hits 170 technologies in parallel. Compare that to a material like Gallium Arsenide, which might score higher on concentration but affects far fewer technologies. The distinction between concentrated-but-narrow and concentrated-and-wide is what this view is designed to surface.
 
 ---
 
@@ -118,7 +118,7 @@ For the Helium scenario, these two sub-tabs together answer the question of scop
 
 The Supply Disruption simulator is the most directly scenario-oriented section. Select a country from a dropdown and the tool models the impact of that country ceasing all production. The results show how many technologies are affected, at what severity, and through which materials and components.
 
-Selecting Qatar runs the analysis across all domains. The summary bar reads: 0 Critical, 152 High, 173 technologies affected, 90 components affected, 10 materials affected. Every affected technology appears in a table with its severity classification, affected component and material counts, the maximum share lost, and how many materials Qatar leads in.
+Selecting Qatar runs the analysis across all domains. The summary bar reads: 0 Critical, 170 High, 173 technologies affected, 90 components affected, 7 materials affected. Every affected technology appears in a table with its severity classification, affected component and material counts, the maximum share lost, and how many materials Qatar leads in.
 
 The severity classifications use concrete thresholds. High severity means the maximum production share lost is 30% or higher, or the disrupted country is the top producer for at least one of that technology's materials. Since Qatar holds 34.6% of Helium production, above the 30% threshold, every technology using Helium gets a High severity rating.
 
@@ -160,13 +160,13 @@ For the Qatar scenario, the Trade Disruption view adds an important nuance that 
 
 The Analyst section generates structured reports from six templates: supply chain risks for a technology, disruption impact of a country, highest concentration risks, country dominance assessment, cross-technology shared materials, and disruption impact of a material. Each template takes a parameter (a technology name, country, or material) and produces a report that synthesizes data from across the other sections.
 
-To continue the Helium scenario, select "Disruption impact of a material" and choose Helium. The tool generates a report titled "Material Disruption Analysis: Helium" that opens with a summary line: used by 152 technologies, high concentration risk (HHI 3,249), top producer the United States at 43.8%.
+To continue the Helium scenario, select "Disruption impact of a material" and choose Helium. The tool generates a report titled "Material Disruption Analysis: Helium" that opens with a summary line: used by 170 technologies, high concentration risk (HHI 3,249), top producer the United States at 43.8%.
 
-The report is organized into sections. Material Overview confirms that Helium is a process consumable used during manufacturing but not present in the final product. Top Producing Countries lists the United States at 43.8%, Qatar at 34.6%, and Russia at 9.2%. Affected Technologies lists the 152 dependent technologies with their individual HHI scores and severity ratings. Most are flagged High.
+The report is organized into sections. Material Overview confirms that Helium is a process consumable used during manufacturing but not present in the final product. Top Producing Countries lists the United States at 43.8%, Qatar at 34.6%, and Russia at 9.2%. Affected Technologies lists the 170 dependent technologies with their individual HHI scores and severity ratings. Most are flagged High.
 
 ![Analyst report scrolled to show systemic risk assessment and recommendations](writeup_screenshots/06b_analyst_helium_report_scrolled.png)
 
-Scrolling down, the Systemic Risk section states directly that Helium is shared across 152 technologies, making it a systemic dependency where a single supply disruption would cascade across multiple product lines. The Recommendations section offers four lines of action: diversify sourcing to underrepresented regions, reduce dependency on the top two producers (Qatar and the United States, which together supply about 78%), coordinate procurement across the 152 technologies that share this dependency, and investigate alternative manufacturing processes that could reduce Helium consumption.
+Scrolling down, the Systemic Risk section states directly that Helium is shared across 170 technologies, making it a systemic dependency where a single supply disruption would cascade across multiple product lines. The Recommendations section offers four lines of action: diversify sourcing to underrepresented regions, reduce dependency on the top two producers (Qatar and the United States, which together supply about 78%), coordinate procurement across the 170 technologies that share this dependency, and investigate alternative manufacturing processes that could reduce Helium consumption.
 
 ### Ask Gemini
 
@@ -192,7 +192,7 @@ The Methodology tab documents the formal definitions behind every metric in the 
 
 An analyst investigating a 40% reduction in Qatar's Helium production would work through the dashboard roughly in this order:
 
-Start with the Material Network. Helium touches 152 technologies across all three domains. This is not a narrow risk.
+Start with the Material Network. Helium touches 170 technologies across all three domains. This is not a narrow risk.
 
 Move to the Technology Network for any individual technology. Click through the graph and you see Helium entering the supply chain as a process consumable, typically for leak testing or purging. Without Helium, the manufacturing process stalls even though Helium is not in the final product.
 
@@ -200,7 +200,7 @@ Check Concentration for the market structure. Helium's HHI of 3,249 means high c
 
 Look at Dominance for Qatar's position. It is not a dominant producer overall, but its influence is concentrated in a single material that touches nearly the entire dataset.
 
-Use Overlap to confirm the systemic scope. Helium is shared across 152 technologies simultaneously. A disruption does not cascade through a chain. It hits 152 technologies in parallel.
+Use Overlap to confirm the systemic scope. Helium is shared across 170 technologies simultaneously. A disruption does not cascade through a chain. It hits 170 technologies in parallel.
 
 Run the Supply Disruption simulator. All 173 Qatar-dependent technologies receive a High severity rating. Maximum share lost: 34.6%.
 
@@ -208,4 +208,4 @@ Check Trade Disruption for the import-side picture. Qatar was the top US Helium 
 
 Finally, use the Analyst section to generate a "Disruption impact of a material" report for Helium. The report synthesizes the data from across all previous sections into a structured document with severity ratings, a systemic risk assessment, and concrete recommendations.
 
-The dashboard does not tell you what to do about the scenario. It tells you where to look and gives you numbers to work with. An analyst can go from "Qatar produces Helium" to "here are the 152 technologies at risk, here is the market concentration, here is the severity at full removal, here is how US imports have shifted over time, and here is how all of this compares to other country-material dependencies in the dataset." What to do with that information is the analyst's job.
+The dashboard does not tell you what to do about the scenario. It tells you where to look and gives you numbers to work with. An analyst can go from "Qatar produces Helium" to "here are the 170 technologies at risk, here is the market concentration, here is the severity at full removal, here is how US imports have shifted over time, and here is how all of this compares to other country-material dependencies in the dataset." What to do with that information is the analyst's job.
